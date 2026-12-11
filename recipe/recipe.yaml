@@ -1,5 +1,5 @@
 context:
-  version: "2.1.2"
+  version: "2.2.0"
 
 package:
   name: tzfpy
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/ringsaturn/tzfpy/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: d6a50b8f3e1809f5d4e81fe7c651c06192df4b9bf5dd73948c42cf2d7aacdd26
+  sha256: 536175c654299f942635f2b4bcbd228d012118cc593f4cea3ccdb8863cd0851e
 
 build:
-  number: 1
+  number: 0
   skip: win and python_impl == "pypy"
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
